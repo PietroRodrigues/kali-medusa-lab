@@ -1,10 +1,7 @@
-admin
-administrator
-root
-user
 msfadmin
-guest
-test
-operator
-support
-ftpuser
+admin
+user
+service
+postgres
+ftp
+gust
